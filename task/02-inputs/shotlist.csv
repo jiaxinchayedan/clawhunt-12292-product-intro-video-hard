@@ -1,0 +1,6 @@
+shot_id,start_s,end_s,easing
+S1,0.0,1.7,easeOutCirc@1.0s
+S2,1.7,4.3,easeOutCirc@0.9s
+S3,4.3,6.1,easeInOutQuint@1.5s
+S4,6.1,8.3,easeOutCirc@0.4s
+S5,8.3,10.0,easeInOutBack@0.7s
